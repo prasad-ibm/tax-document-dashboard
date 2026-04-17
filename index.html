@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Invoice Processing Agent — Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <div class="logo-mark" id="logo-mark"></div>
+      <div class="brand-text">
+        <div class="brand-title" id="brand-title"></div>
+        <div class="brand-subtitle" id="brand-subtitle"></div>
+      </div>
+    </div>
+    <div class="header-meta">
+      <div class="period-badge" id="period-badge"></div>
+      <select class="region-select" id="region-select" aria-label="Region selector"></select>
+    </div>
+  </header>
+
+  <nav class="tab-nav" role="tablist">
+    <button class="tab-btn active" data-tab="process-flow" role="tab">Process Flow</button>
+    <button class="tab-btn" data-tab="analysis" role="tab">Analysis</button>
+    <button class="tab-btn" data-tab="agent-insight" role="tab">Agent Insight</button>
+    <button class="tab-btn" data-tab="agents" role="tab">Agents</button>
+  </nav>
+
+  <main class="tab-content">
+    <section id="tab-process-flow" class="tab-panel active" role="tabpanel"></section>
+    <section id="tab-analysis" class="tab-panel" role="tabpanel"></section>
+    <section id="tab-agent-insight" class="tab-panel" role="tabpanel"></section>
+    <section id="tab-agents" class="tab-panel" role="tabpanel"></section>
+  </main>
+
+  <footer class="site-footer">
+    <div>Part of the <a href="https://nextgenbpo.app" target="_blank" rel="noopener">NextGen Business Operations Intelligence Platform</a></div>
+    <div class="footer-meta"><span id="footer-version"></span></div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
